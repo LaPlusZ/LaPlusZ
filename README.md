@@ -20,7 +20,6 @@
 
 ### About Me
 - 🎓 **Computer Engineering** student at **Chulalongkorn University** (Cumulative GPA: **3.90**)
-- 💼 Former **Backend Developer Intern** at **Choco Card Enterprise (ChocoCRM)** *(C#, .NET Core, SQL — CRM/CDP/POS Back-office)*
 - 🚀 Interested in **AI / LLM Engineering, Computer Vision, Full-Stack Cloud-Native Systems, and Cybersecurity**
 
 ---
