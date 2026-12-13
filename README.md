@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Kasidit%20Prajongkarn&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%40%20Chulalongkorn%20University&descAlignY=60&descSize=16" width="100%" />
 
   <a href="https://github.com/LaPlusZ">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Engineering+%40+Chulalongkorn+University+(GPA+3.90);Former+Backend+Developer+Intern+%40+ChocoCRM;Building+LLM+Pipelines%2C+Computer+Vision+%26+AI+IoT+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Engineering+%40+Chulalongkorn+University;Former+Backend+Developer+Intern+%40+ChocoCRM;Building+LLM+Pipelines%2C+Computer+Vision+%26+AI+IoT+Systems" alt="Typing SVG" />
   </a>
 
   <p>
