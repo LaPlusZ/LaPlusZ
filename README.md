@@ -1,6 +1,6 @@
 ### Hi, I'm Kasidit Prajongkarn 👋
 
-Computer Engineering student at **Chulalongkorn University** (GPA 3.90) and former **Backend Developer Intern at ChocoCRM**.  
+Computer Engineering student at **Chulalongkorn University**.
 I enjoy building **LLM/AI pipelines, Computer Vision analytics, Full-Stack web systems, and Embedded IoT** applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kasidit-prajongkarn/)
